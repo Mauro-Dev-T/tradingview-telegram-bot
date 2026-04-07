@@ -1,10 +1,12 @@
 # 🚀 TradingView → Telegram Trading Signals Bot
+![Trading Signals Bot](assets/Gemini_Generated_Image_o0qoq8o0qoq8o0qo.png)
 
 Automated system that receives TradingView webhook alerts and sends structured trading signals to Telegram in real time.
 
 ---
 
 ## 📌 Overview
+![Bot in action](assets/1000368865.jpg)
 
 This is **Module 1** of a larger trading automation system. It handles the signal notification layer — the next module will include automatic order execution via exchange API (Binance/Bybit).
 
