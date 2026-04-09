@@ -6,8 +6,8 @@ from datetime import datetime
 app = Flask(__name__)
 
 # 🔐 CONFIG
-TELEGRAM_TOKEN = "8458245974:AAGxcZLZ6z6QIrciUkwipd_hK5P_kgrRtB0"
-CHAT_ID = "6216459013"
+TELEGRAM_TOKEN = "TELEGRAM TOKEN"
+CHAT_ID = "CHAD ID"
 SECRET = "mysecret"
 
 
