@@ -1,11 +1,11 @@
-# 🚀 TradingView → Telegram Trading Signals Bot
+#  TradingView → Telegram Trading Signals Bot
 <img src="assets/Gemini_Generated_Image_o0qoq8o0qoq8o0qo.png" width="600"/>
 
 Automated system that receives TradingView webhook alerts and sends structured trading signals to Telegram in real time.
 
 ---
 
-## 📌 Overview
+##  Overview
 <img src="assets/1000368865.jpg" width="300"/>
 
 This is **Module 1** of a larger trading automation system. It handles the signal notification layer — the next module will include automatic order execution via exchange API (Binance/Bybit).
@@ -15,7 +15,7 @@ TradingView Alert → Webhook → Python (Flask) → Telegram Bot
 
 ---
 
-## ⚙️ Features
+##  Features
 
 - Receives TradingView webhook alerts via HTTP POST
 - Generates structured LONG and SHORT setups
@@ -26,7 +26,7 @@ TradingView Alert → Webhook → Python (Flask) → Telegram Bot
 
 ---
 
-## 🛠️ Tech Stack
+##  Tech Stack
 
 - Python 3
 - Flask
@@ -35,33 +35,33 @@ TradingView Alert → Webhook → Python (Flask) → Telegram Bot
 
 ---
 
-## 📲 Signal Output Example
+##  Signal Output Example
 
-🚀 TRADING SIGNAL - BTCUSDT
+ TRADING SIGNAL - BTCUSDT
 Strategy: Bollinger Bands Reversal
 
-📊 Market Data
+ Market Data
 - Price: 65000.0
 - Time: 2026-04-06 17:21:20
 
-🟢 LONG (BUY) Setup
+ LONG (BUY) Setup
 - Entry: 65000.0
 - Stop Loss: 64675.0
 - Take Profit: 65650.0
 - R/R Ratio: 1:2
 
-🔴 SHORT (SELL) Setup
+ SHORT (SELL) Setup
 - Entry: 65000.0
 - Stop Loss: 65325.0
 - Take Profit: 64350.0
 - R/R Ratio: 1:2
 
-⚠️ Risk per trade: 0.5%
-🤖 Automated System | TradingView + Python
+ Risk per trade: 0.5%
+ Automated System | TradingView + Python
 
 ---
 
-## 🚀 Getting Started
+##  Getting Started
 
 ### 1. Clone the repository
 git clone https://github.com/Mauro-Dev-T/tradingview-telegram-bot.git
@@ -84,7 +84,7 @@ python demo.py
 
 ---
 
-## 📡 TradingView Webhook Setup
+##  TradingView Webhook Setup
 
 In your TradingView alert, set the webhook URL to:
 http://your-server-ip:5000/webhook
@@ -98,7 +98,7 @@ And use this JSON payload:
 
 ---
 
-## 🔮 Roadmap
+##  Roadmap
 
 - [x] Module 1 — Signal notifications via Telegram
 - [ ] Module 2 — Automatic order execution via Binance/Bybit API
@@ -106,7 +106,7 @@ And use this JSON payload:
 
 ---
 
-## 👨‍💻 Author
+##  Author
 
 **Mauro Dev** — Python Developer | Trading Automation Specialist
 [Upwork Profile](https://www.upwork.com/freelancers/~016463e7b3cbc8fa20)
